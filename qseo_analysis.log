@@ -1,0 +1,529 @@
+2025-12-09 16:02:02,672 - INFO - Starting Q-SEO analysis...
+2025-12-09 16:02:02,673 - INFO - Fetching data from M25 sheet...
+2025-12-09 16:02:02,673 - INFO - Fetching data from MCP server: http://localhost:3000
+2025-12-09 16:02:06,367 - INFO - Successfully fetched 2621 rows from M25 sheet
+2025-12-09 16:02:06,368 - INFO - Processing Q-SEO hotels...
+2025-12-09 16:02:06,369 - INFO - Starting extraction of Q-SEO hotels...
+2025-12-09 16:02:06,369 - WARNING - No hyperlink found for hotel: 369 Degres
+2025-12-09 16:02:06,369 - WARNING - No hyperlink found for hotel: Acapulco Lloret De Mar
+2025-12-09 16:02:06,369 - WARNING - No hyperlink found for hotel: Alea Tulum
+2025-12-09 16:02:06,370 - WARNING - No hyperlink found for hotel: Alfred Sommier Paris
+2025-12-09 16:02:06,370 - WARNING - No hyperlink found for hotel: Alpen Valley Mont Blanc
+2025-12-09 16:02:06,371 - WARNING - No hyperlink found for hotel: Aquabella Aix En Provence
+2025-12-09 16:02:06,371 - WARNING - No hyperlink found for hotel: Aquamarin Beach Houses Sant Elm
+2025-12-09 16:02:06,371 - WARNING - No hyperlink found for hotel: Aquamarin St Elm
+2025-12-09 16:02:06,371 - WARNING - No hyperlink found for hotel: Arc La Rambla Barcelona
+2025-12-09 16:02:06,372 - WARNING - No hyperlink found for hotel: Arcade Paris
+2025-12-09 16:02:06,372 - WARNING - No hyperlink found for hotel: Atiram Oriente Barcelona
+2025-12-09 16:02:06,372 - WARNING - No hyperlink found for hotel: Bandha Hotel & Suites Bali
+2025-12-09 16:02:06,372 - WARNING - No hyperlink found for hotel: Baobab Suites Adeje
+2025-12-09 16:02:06,372 - WARNING - No hyperlink found for hotel: Barsey by Warwick
+2025-12-09 16:02:06,372 - WARNING - No hyperlink found for hotel: Bassano Paris
+2025-12-09 16:02:06,373 - WARNING - No hyperlink found for hotel: Bastion Luxury Hotel
+2025-12-09 16:02:06,373 - WARNING - No hyperlink found for hotel: Baume Hotel Paris
+2025-12-09 16:02:06,373 - WARNING - No hyperlink found for hotel: Bay Gardens
+2025-12-09 16:02:06,374 - WARNING - No hyperlink found for hotel: Bay Gardens Beach Resort & Spa
+2025-12-09 16:02:06,374 - WARNING - No hyperlink found for hotel: Bay Gardens Hotel
+2025-12-09 16:02:06,374 - WARNING - No hyperlink found for hotel: Bay Gardens Inn
+2025-12-09 16:02:06,374 - WARNING - No hyperlink found for hotel: Bay Gardens Marina Haven
+2025-12-09 16:02:06,374 - WARNING - No hyperlink found for hotel: Bedford Paris
+2025-12-09 16:02:06,374 - WARNING - No hyperlink found for hotel: Belle Juliette Hotel and Spa Paris
+2025-12-09 16:02:06,374 - WARNING - No hyperlink found for hotel: Berny Antony
+2025-12-09 16:02:06,375 - WARNING - No hyperlink found for hotel: BessaHotel Baixa Porto
+2025-12-09 16:02:06,375 - WARNING - No hyperlink found for hotel: BessaHotel Boavista Porto
+2025-12-09 16:02:06,375 - WARNING - No hyperlink found for hotel: BessaHotel Group
+2025-12-09 16:02:06,375 - WARNING - No hyperlink found for hotel: BessaHotel Liberdade Lisboa
+2025-12-09 16:02:06,375 - WARNING - No hyperlink found for hotel: Best Western Favorit Ludwigsburg
+2025-12-09 16:02:06,376 - WARNING - No hyperlink found for hotel: Best Western Royal Santina Roma
+2025-12-09 16:02:06,376 - WARNING - No hyperlink found for hotel: Bikini Cala Milor
+2025-12-09 16:02:06,376 - WARNING - No hyperlink found for hotel: Biohotel Organic Suites Bogota
+2025-12-09 16:02:06,376 - WARNING - No hyperlink found for hotel: Bioxury Bogota
+2025-12-09 16:02:06,376 - WARNING - No hyperlink found for hotel: Botánico & The Oriental Spa Garden 5*GL
+2025-12-09 16:02:06,376 - WARNING - No hyperlink found for hotel: Cabo Blanco Colonia de St Jordi
+2025-12-09 16:02:06,376 - WARNING - No hyperlink found for hotel: Can Ribera By Zafiro
+2025-12-09 16:02:06,376 - WARNING - No hyperlink found for hotel: Capital & Townshouse London
+2025-12-09 16:02:06,377 - WARNING - No hyperlink found for hotel: Caramelo Marina Cala'n Bosch
+2025-12-09 16:02:06,377 - WARNING - No hyperlink found for hotel: Caramelo Palma Beach
+2025-12-09 16:02:06,377 - WARNING - No hyperlink found for hotel: Casa Marquesa Colonia de St Jordi
+2025-12-09 16:02:06,377 - WARNING - No hyperlink found for hotel: Castel Hoertenberg Bolzano
+2025-12-09 16:02:06,377 - WARNING - No hyperlink found for hotel: Castell Royal Canyamel
+2025-12-09 16:02:06,377 - WARNING - No hyperlink found for hotel: College Hotel Lyon
+2025-12-09 16:02:06,377 - WARNING - No hyperlink found for hotel: Continental Forges Les Eaux
+2025-12-09 16:02:06,378 - WARNING - No hyperlink found for hotel: Cook s Club Calviá Beach
+2025-12-09 16:02:06,378 - WARNING - No hyperlink found for hotel: Coral
+2025-12-09 16:02:06,378 - WARNING - No hyperlink found for hotel: Coral California Playa de Las Americas
+2025-12-09 16:02:06,378 - WARNING - No hyperlink found for hotel: Coral Compostela Beach Playa de Las Americas
+2025-12-09 16:02:06,378 - WARNING - No hyperlink found for hotel: Coral Compostela Golf  Playas de Las Americas
+2025-12-09 16:02:06,378 - WARNING - No hyperlink found for hotel: Coral Costa Caribe Juan Dolio
+2025-12-09 16:02:06,378 - WARNING - No hyperlink found for hotel: Coral Cotillo Beach Fuerteventura
+2025-12-09 16:02:06,378 - WARNING - No hyperlink found for hotel: Coral Dreams Costa Adeje Tenerife
+2025-12-09 16:02:06,378 - WARNING - No hyperlink found for hotel: Coral La Quinta Park Suites Tenerife
+2025-12-09 16:02:06,378 - WARNING - No hyperlink found for hotel: Coral Los Alisios Los Cristianos
+2025-12-09 16:02:06,378 - WARNING - No hyperlink found for hotel: Coral Los Silos Tenerife
+2025-12-09 16:02:06,379 - WARNING - No hyperlink found for hotel: Coral Ocean View Costa Adeje Tenerife
+2025-12-09 16:02:06,379 - WARNING - No hyperlink found for hotel: Coral Suites & Spa Playa Las Americas
+2025-12-09 16:02:06,379 - WARNING - No hyperlink found for hotel: Coral Teide Mar Puerto de La Cruz Tenerife
+2025-12-09 16:02:06,379 - WARNING - No hyperlink found for hotel: Coral Villas La Quinta Santa Ursula
+2025-12-09 16:02:06,379 - WARNING - No hyperlink found for hotel: Cosmos Contrexeville
+2025-12-09 16:02:06,379 - WARNING - No hyperlink found for hotel: Cowley Manor
+2025-12-09 16:02:06,379 - WARNING - No hyperlink found for hotel: Cristal Hotel & Spa Cannes
+2025-12-09 16:02:06,379 - WARNING - No hyperlink found for hotel: Dames Du Pantheon
+2025-12-09 16:02:06,379 - WARNING - No hyperlink found for hotel: Design Sorbonne
+2025-12-09 16:02:06,379 - WARNING - No hyperlink found for hotel: Domaine de Divonne
+2025-12-09 16:02:06,379 - WARNING - No hyperlink found for hotel: Don Camilo Sant Elm
+2025-12-09 16:02:06,380 - WARNING - No hyperlink found for hotel: Dorisol Buganvilia Madeira
+2025-12-09 16:02:06,380 - WARNING - No hyperlink found for hotel: Dorisol Estrelicia
+2025-12-09 16:02:06,380 - WARNING - No hyperlink found for hotel: Dorisol Mimosa Studio Funchal
+2025-12-09 16:02:06,380 - WARNING - No hyperlink found for hotel: Dragos Del Norte Tenerife
+2025-12-09 16:02:06,380 - WARNING - No hyperlink found for hotel: Dragos del Sur Tenerife
+2025-12-09 16:02:06,380 - WARNING - No hyperlink found for hotel: Du Bois Paris
+2025-12-09 16:02:06,380 - WARNING - No hyperlink found for hotel: Ecrin Blanc Courchevel 1650
+2025-12-09 16:02:06,380 - WARNING - No hyperlink found for hotel: Eden Hotel & Spa Cannes
+2025-12-09 16:02:06,380 - WARNING - No hyperlink found for hotel: Ehotels Lyon Group
+2025-12-09 16:02:06,381 - WARNING - No hyperlink found for hotel: Elisa Playa de Muro
+2025-12-09 16:02:06,381 - WARNING - No hyperlink found for hotel: Elysees Ceramic Paris
+2025-12-09 16:02:06,381 - WARNING - No hyperlink found for hotel: Elysees Union Paris
+2025-12-09 16:02:06,381 - WARNING - No hyperlink found for hotel: Ermitage Lyon
+2025-12-09 16:02:06,381 - WARNING - No hyperlink found for hotel: Experimental Chalet Verbier
+2025-12-09 16:02:06,381 - WARNING - No hyperlink found for hotel: Experimental Group
+2025-12-09 16:02:06,381 - WARNING - No hyperlink found for hotel: Florasol Residence Funchal
+2025-12-09 16:02:06,381 - WARNING - No hyperlink found for hotel: Florida Magaluf
+2025-12-09 16:02:06,381 - WARNING - No hyperlink found for hotel: ForgesHotel Normandie
+2025-12-09 16:02:06,381 - WARNING - No hyperlink found for hotel: Fourviere Hotel Lyon
+2025-12-09 16:02:06,381 - WARNING - No hyperlink found for hotel: Garage Biarritz
+2025-12-09 16:02:06,381 - WARNING - No hyperlink found for hotel: Geotel Antofagasta
+2025-12-09 16:02:06,381 - WARNING - No hyperlink found for hotel: Geotel Calama
+2025-12-09 16:02:06,381 - WARNING - No hyperlink found for hotel: GHL Abadia Plaza Risaralda
+2025-12-09 16:02:06,381 - WARNING - No hyperlink found for hotel: GHL Barranquilla Atlantico
+2025-12-09 16:02:06,381 - WARNING - No hyperlink found for hotel: GHL Capital Bogota
+2025-12-09 16:02:06,381 - WARNING - No hyperlink found for hotel: GHL Collection 93
+2025-12-09 16:02:06,381 - WARNING - No hyperlink found for hotel: GHL Collection Armeria Real Bolivar
+2025-12-09 16:02:06,381 - WARNING - No hyperlink found for hotel: GHL Collection Barranquilla Atlantico
+2025-12-09 16:02:06,381 - WARNING - No hyperlink found for hotel: GHL Collection Hamilton Cundinamarca
+2025-12-09 16:02:06,383 - WARNING - No hyperlink found for hotel: GHL Collection Soho suites Cordoba
+2025-12-09 16:02:06,383 - WARNING - No hyperlink found for hotel: GHL Grand Villavicencio
+2025-12-09 16:02:06,383 - WARNING - No hyperlink found for hotel: GHL Hotel Arsenal Cartagena
+2025-12-09 16:02:06,383 - WARNING - No hyperlink found for hotel: GHL Hotel Relax Corales de Indias
+2025-12-09 16:02:06,383 - WARNING - No hyperlink found for hotel: GHL Hotel Relax Costa Azul
+2025-12-09 16:02:06,383 - WARNING - No hyperlink found for hotel: GHL Hotel San Lazaro Cartagena
+2025-12-09 16:02:06,383 - WARNING - No hyperlink found for hotel: GHL Hoteles
+2025-12-09 16:02:06,384 - WARNING - No hyperlink found for hotel: GHL Lago Titicaca
+2025-12-09 16:02:06,384 - WARNING - No hyperlink found for hotel: GHL Monteria
+2025-12-09 16:02:06,384 - WARNING - No hyperlink found for hotel: GHL Porton Medellin
+2025-12-09 16:02:06,384 - WARNING - No hyperlink found for hotel: GHL Relax Hotel Club El Puente
+2025-12-09 16:02:06,384 - WARNING - No hyperlink found for hotel: GHL Relax Hotel Makana Resort
+2025-12-09 16:02:06,384 - WARNING - No hyperlink found for hotel: GHL Style Barrancabermeja
+2025-12-09 16:02:06,384 - WARNING - No hyperlink found for hotel: GHL Style Bogota Occidente
+2025-12-09 16:02:06,384 - WARNING - No hyperlink found for hotel: GHL Style Neiva
+2025-12-09 16:02:06,384 - WARNING - No hyperlink found for hotel: GHL Style Yopal
+2025-12-09 16:02:06,384 - WARNING - No hyperlink found for hotel: GHL Sunrise San Andres
+2025-12-09 16:02:06,384 - WARNING - No hyperlink found for hotel: GHL Torre Monserrate Bogota
+2025-12-09 16:02:06,384 - WARNING - No hyperlink found for hotel: Globales
+2025-12-09 16:02:06,384 - WARNING - No hyperlink found for hotel: Globales Acis y Galatea Madrid Barajas
+2025-12-09 16:02:06,385 - WARNING - No hyperlink found for hotel: Globales Acuario Puerto de la Cruz
+2025-12-09 16:02:06,385 - WARNING - No hyperlink found for hotel: Globales Almirante Farragut Ciudadela
+2025-12-09 16:02:06,385 - WARNING - No hyperlink found for hotel: Globales America Calas de Mallorca
+2025-12-09 16:02:06,385 - WARNING - No hyperlink found for hotel: Globales Aptos Costa de la Calma
+2025-12-09 16:02:06,385 - WARNING - No hyperlink found for hotel: Globales Aptos Lord Nelson Es Migjorn Gran
+2025-12-09 16:02:06,385 - WARNING - No hyperlink found for hotel: Globales Aptos Montemar Cala Llonga
+2025-12-09 16:02:06,385 - WARNING - No hyperlink found for hotel: Globales Aptos Nova Palmanova
+2025-12-09 16:02:06,385 - WARNING - No hyperlink found for hotel: Globales Aptos Verdemar St Ponsa
+2025-12-09 16:02:06,385 - WARNING - No hyperlink found for hotel: Globales Binimar Cales Piques
+2025-12-09 16:02:06,385 - WARNING - No hyperlink found for hotel: Globales Bouganvilla Sa Coma
+2025-12-09 16:02:06,385 - WARNING - No hyperlink found for hotel: Globales Cala Blanca
+2025-12-09 16:02:06,386 - WARNING - No hyperlink found for hotel: Globales Cala Bona
+2025-12-09 16:02:06,386 - WARNING - No hyperlink found for hotel: Globales Cala n Blanes Ciudadela
+2025-12-09 16:02:06,386 - WARNING - No hyperlink found for hotel: Globales Cala n Bosch
+2025-12-09 16:02:06,386 - WARNING - No hyperlink found for hotel: Globales Cala Vinas Aptos
+2025-12-09 16:02:06,386 - WARNING - No hyperlink found for hotel: Globales Cala Vinas Hotel
+2025-12-09 16:02:06,386 - WARNING - No hyperlink found for hotel: Globales Camino Real Managua
+2025-12-09 16:02:06,386 - WARNING - No hyperlink found for hotel: Globales Castillo de Ayud Calatayud
+2025-12-09 16:02:06,386 - WARNING - No hyperlink found for hotel: Globales Condes de Alcudia
+2025-12-09 16:02:06,386 - WARNING - No hyperlink found for hotel: Globales Conti Zurich
+2025-12-09 16:02:06,386 - WARNING - No hyperlink found for hotel: Globales Cortijo Blanco San Pedro de Alcantara
+2025-12-09 16:02:06,386 - WARNING - No hyperlink found for hotel: Globales Costa Tropical Costa Antigua
+2025-12-09 16:02:06,386 - WARNING - No hyperlink found for hotel: Globales de los Reyes Madrid
+2025-12-09 16:02:06,386 - WARNING - No hyperlink found for hotel: Globales Don Pedro Cala San Vicente
+2025-12-09 16:02:06,386 - WARNING - No hyperlink found for hotel: Globales Gardenia Fuengirola
+2025-12-09 16:02:06,386 - WARNING - No hyperlink found for hotel: Globales Lord Nelson Es Migjorn Gran
+2025-12-09 16:02:06,386 - WARNING - No hyperlink found for hotel: Globales los Delfines Cala n Forcat
+2025-12-09 16:02:06,386 - WARNING - No hyperlink found for hotel: Globales los Patos Park Benalmadena
+2025-12-09 16:02:06,386 - WARNING - No hyperlink found for hotel: Globales Maioris Llucmajor
+2025-12-09 16:02:06,386 - WARNING - No hyperlink found for hotel: Globales Mediterrani Ciudadela
+2025-12-09 16:02:06,386 - WARNING - No hyperlink found for hotel: Globales Mimosa Palmanova
+2025-12-09 16:02:06,386 - WARNING - No hyperlink found for hotel: Globales Palmanova
+2025-12-09 16:02:06,386 - WARNING - No hyperlink found for hotel: Globales Palmanova Palace
+2025-12-09 16:02:06,386 - WARNING - No hyperlink found for hotel: Globales Panama Palmanova
+2025-12-09 16:02:06,388 - WARNING - No hyperlink found for hotel: Globales Paraiso Beach Estepona
+2025-12-09 16:02:06,388 - WARNING - No hyperlink found for hotel: Globales Pionero St Ponsa
+2025-12-09 16:02:06,388 - WARNING - No hyperlink found for hotel: Globales Playa Estepona
+2025-12-09 16:02:06,388 - WARNING - No hyperlink found for hotel: Globales Playa St Ponsa
+2025-12-09 16:02:06,388 - WARNING - No hyperlink found for hotel: Globales Post Hotel and Wellness Liege
+2025-12-09 16:02:06,388 - WARNING - No hyperlink found for hotel: Globales Pueblo Andaluz Marbella
+2025-12-09 16:02:06,388 - WARNING - No hyperlink found for hotel: Globales Reina Cristina Algeciras
+2025-12-09 16:02:06,388 - WARNING - No hyperlink found for hotel: Globales Republica Buenos Aires
+2025-12-09 16:02:06,388 - WARNING - No hyperlink found for hotel: Globales Samoa Calas de Mallorca
+2025-12-09 16:02:06,388 - WARNING - No hyperlink found for hotel: Globales Simar Cala San Vicente
+2025-12-09 16:02:06,388 - WARNING - No hyperlink found for hotel: Globales St Lucia Palmanova
+2025-12-09 16:02:06,388 - WARNING - No hyperlink found for hotel: Globales St Ponsa Park
+2025-12-09 16:02:06,388 - WARNING - No hyperlink found for hotel: Globales Tamaimo Tropical Puerto Santiago
+2025-12-09 16:02:06,388 - WARNING - No hyperlink found for hotel: Globales Torrenova
+2025-12-09 16:02:06,388 - WARNING - No hyperlink found for hotel: Grand Hotel Thalasso St Jean de Luz
+2025-12-09 16:02:06,388 - WARNING - No hyperlink found for hotel: Grand Leon Colonia de St Jordi
+2025-12-09 16:02:06,388 - WARNING - No hyperlink found for hotel: Grand Pigalle Paris
+2025-12-09 16:02:06,388 - WARNING - No hyperlink found for hotel: Grands Boulevards Paris
+2025-12-09 16:02:06,388 - WARNING - No hyperlink found for hotel: HCC Hotels
+2025-12-09 16:02:06,388 - WARNING - No hyperlink found for hotel: HCC Montblanc Barcelona
+2025-12-09 16:02:06,389 - WARNING - No hyperlink found for hotel: HCC Regente Barcelona
+2025-12-09 16:02:06,389 - WARNING - No hyperlink found for hotel: HCC St Moritz Barcelona
+2025-12-09 16:02:06,389 - WARNING - No hyperlink found for hotel: HCC Taber Barcelona
+2025-12-09 16:02:06,389 - WARNING - No hyperlink found for hotel: Henrietta London
+2025-12-09 16:02:06,389 - WARNING - No hyperlink found for hotel: Hilton Princess Managua
+2025-12-09 16:02:06,389 - WARNING - No hyperlink found for hotel: Hotel 75 Tel Aviv
+2025-12-09 16:02:06,389 - WARNING - No hyperlink found for hotel: Hotel Alahuar
+2025-12-09 16:02:06,389 - WARNING - No hyperlink found for hotel: Hotel Casino des Palmiers Hyeres
+2025-12-09 16:02:06,389 - WARNING - No hyperlink found for hotel: Hotel du Parc Salies de Béarn
+2025-12-09 16:02:06,389 - WARNING - No hyperlink found for hotel: Hotel Eclat Beijing
+2025-12-09 16:02:06,389 - WARNING - No hyperlink found for hotel: Hotel Jnterlaken
+2025-12-09 16:02:06,390 - WARNING - No hyperlink found for hotel: Hotel La Estación
+2025-12-09 16:02:06,390 - WARNING - No hyperlink found for hotel: Hotel Poseidon Playa
+2025-12-09 16:02:06,390 - WARNING - No hyperlink found for hotel: Hotel Poseidon Playas De Guardamar
+2025-12-09 16:02:06,390 - WARNING - No hyperlink found for hotel: Hotel Poseidon Playas De Torrevieja
+2025-12-09 16:02:06,390 - WARNING - No hyperlink found for hotel: Hoteles Estelar
+2025-12-09 16:02:06,390 - WARNING - No hyperlink found for hotel: Hoteles Poseidon
+2025-12-09 16:02:06,390 - WARNING - No hyperlink found for hotel: Hotels Paris Rive Gauche
+2025-12-09 16:02:06,390 - WARNING - No hyperlink found for hotel: Howard Johnson la Canada Cordoba
+2025-12-09 16:02:06,390 - WARNING - No hyperlink found for hotel: Hyatt Regency Bangkok Suvarnabhumi Airport
+2025-12-09 16:02:06,390 - WARNING - No hyperlink found for hotel: Il Palazzo Venezia
+2025-12-09 16:02:06,391 - WARNING - No hyperlink found for hotel: Jacob Samuel Tel Aviv
+2025-12-09 16:02:06,391 - WARNING - No hyperlink found for hotel: Jangle Paris CDG Airport
+2025-12-09 16:02:06,391 - WARNING - No hyperlink found for hotel: Jiva Hill Crozet
+2025-12-09 16:02:06,391 - WARNING - No hyperlink found for hotel: Jo&Joe Group
+2025-12-09 16:02:06,391 - WARNING - No hyperlink found for hotel: Jo&Joe Hossegor
+2025-12-09 16:02:06,391 - WARNING - No hyperlink found for hotel: Jo&Joe Paris Gentilly
+2025-12-09 16:02:06,391 - WARNING - No hyperlink found for hotel: Jo&Joe Paris Nation
+2025-12-09 16:02:06,391 - WARNING - No hyperlink found for hotel: Jo&Joe Roma
+2025-12-09 16:02:06,392 - WARNING - No hyperlink found for hotel: Jo&Joe Vienna
+2025-12-09 16:02:06,392 - WARNING - No hyperlink found for hotel: Ki Space Val d'Europe
+2025-12-09 16:02:06,392 - WARNING - No hyperlink found for hotel: Kouhana Hotels
+2025-12-09 16:02:06,392 - WARNING - No hyperlink found for hotel: Krystal Beach Acapulco
+2025-12-09 16:02:06,392 - WARNING - No hyperlink found for hotel: Krystal Cancun
+2025-12-09 16:02:06,392 - WARNING - No hyperlink found for hotel: Krystal Grand Cancun
+2025-12-09 16:02:06,392 - WARNING - No hyperlink found for hotel: Krystal Grand Los Cabos
+2025-12-09 16:02:06,392 - WARNING - No hyperlink found for hotel: Krystal Grand Nuevo Vallarta
+2025-12-09 16:02:06,392 - WARNING - No hyperlink found for hotel: Krystal Grand Puerto Vallarta
+2025-12-09 16:02:06,392 - WARNING - No hyperlink found for hotel: Krystal Grand Suites Mexico City
+2025-12-09 16:02:06,392 - WARNING - No hyperlink found for hotel: Krystal Hotels and Resorts
+2025-12-09 16:02:06,392 - WARNING - No hyperlink found for hotel: Krystal Ixtapa
+2025-12-09 16:02:06,393 - WARNING - No hyperlink found for hotel: Krystal Monterrey
+2025-12-09 16:02:06,393 - WARNING - No hyperlink found for hotel: Krystal Puerto Vallarta
+2025-12-09 16:02:06,393 - WARNING - No hyperlink found for hotel: Krystal Satelite Maria Barbara Mexico City
+2025-12-09 16:02:06,393 - WARNING - No hyperlink found for hotel: Krystal Urban Aeropuerto Mexico City
+2025-12-09 16:02:06,393 - WARNING - No hyperlink found for hotel: Krystal Urban Cancun
+2025-12-09 16:02:06,393 - WARNING - No hyperlink found for hotel: Krystal Urban Guadalajara
+2025-12-09 16:02:06,394 - WARNING - No hyperlink found for hotel: Krystal Urban Juarez City
+2025-12-09 16:02:06,394 - WARNING - No hyperlink found for hotel: Krystal Urban Monterrey
+2025-12-09 16:02:06,394 - WARNING - No hyperlink found for hotel: L'Arboisie Megeve
+2025-12-09 16:02:06,394 - WARNING - No hyperlink found for hotel: L'Echappée du Casino Dieppe
+2025-12-09 16:02:06,394 - WARNING - No hyperlink found for hotel: Laguna Canyamel
+2025-12-09 16:02:06,394 - WARNING - No hyperlink found for hotel: Laguna Garden Canyamel
+2025-12-09 16:02:06,394 - WARNING - No hyperlink found for hotel: Landmar
+2025-12-09 16:02:06,394 - WARNING - No hyperlink found for hotel: Latam Hotel Plaza Pradera Quetzaltenango
+2025-12-09 16:02:06,394 - WARNING - No hyperlink found for hotel: Les Grands Hommes
+2025-12-09 16:02:06,394 - WARNING - No hyperlink found for hotel: Lido Park Paguera
+2025-12-09 16:02:06,394 - WARNING - No hyperlink found for hotel: Liebes Rot-Fluh Haldensee
+2025-12-09 16:02:06,394 - WARNING - No hyperlink found for hotel: Los Dragos Group
+2025-12-09 16:02:06,394 - WARNING - No hyperlink found for hotel: Lujo Bodrum
+2025-12-09 16:02:06,395 - WARNING - No hyperlink found for hotel: Magani Hotel & Spa Bali
+2025-12-09 16:02:06,395 - WARNING - No hyperlink found for hotel: Makani Luxury Wanderlust Cartagena
+2025-12-09 16:02:06,395 - WARNING - No hyperlink found for hotel: Mama Shelter
+2025-12-09 16:02:06,395 - WARNING - No hyperlink found for hotel: Mama Shelter Belgrade
+2025-12-09 16:02:06,395 - WARNING - No hyperlink found for hotel: Mama Shelter Bordeaux
+2025-12-09 16:02:06,395 - WARNING - No hyperlink found for hotel: Mama Shelter Dijon
+2025-12-09 16:02:06,395 - WARNING - No hyperlink found for hotel: Mama Shelter Lille
+2025-12-09 16:02:06,395 - WARNING - No hyperlink found for hotel: Mama Shelter Lisboa
+2025-12-09 16:02:06,395 - WARNING - No hyperlink found for hotel: Mama Shelter London Shoreditch
+2025-12-09 16:02:06,396 - WARNING - No hyperlink found for hotel: Mama Shelter Los Angeles Hollywood
+2025-12-09 16:02:06,396 - WARNING - No hyperlink found for hotel: Mama Shelter Luxembourg
+2025-12-09 16:02:06,396 - WARNING - No hyperlink found for hotel: Mama Shelter Lyon
+2025-12-09 16:02:06,396 - WARNING - No hyperlink found for hotel: Mama Shelter Marseille
+2025-12-09 16:02:06,396 - WARNING - No hyperlink found for hotel: Mama Shelter Nice
+2025-12-09 16:02:06,396 - WARNING - No hyperlink found for hotel: Mama Shelter Paris East
+2025-12-09 16:02:06,396 - WARNING - No hyperlink found for hotel: Mama Shelter Paris La Defense
+2025-12-09 16:02:06,396 - WARNING - No hyperlink found for hotel: Mama Shelter Paris West
+2025-12-09 16:02:06,396 - WARNING - No hyperlink found for hotel: Mama Shelter Prague
+2025-12-09 16:02:06,396 - WARNING - No hyperlink found for hotel: Mama Shelter Rennes
+2025-12-09 16:02:06,396 - WARNING - No hyperlink found for hotel: Mama Shelter Roma
+2025-12-09 16:02:06,396 - WARNING - No hyperlink found for hotel: Mama Shelter Toulouse
+2025-12-09 16:02:06,396 - WARNING - No hyperlink found for hotel: Mamie Megeve
+2025-12-09 16:02:06,396 - WARNING - No hyperlink found for hotel: Mar Senses
+2025-12-09 16:02:06,397 - WARNING - No hyperlink found for hotel: Mar Suites Formentera
+2025-12-09 16:02:06,397 - WARNING - No hyperlink found for hotel: Marignan Champs-Elysees
+2025-12-09 16:02:06,397 - WARNING - No hyperlink found for hotel: Marques Colonia de St Jordi
+2025-12-09 16:02:06,397 - WARNING - No hyperlink found for hotel: MarSenses Ferrera Blanca Adult Only
+2025-12-09 16:02:06,397 - WARNING - No hyperlink found for hotel: MarSenses Ferrera Blanca Family
+2025-12-09 16:02:06,397 - WARNING - No hyperlink found for hotel: MarSenses Natura olea
+2025-12-09 16:02:06,397 - WARNING - No hyperlink found for hotel: MarSenses Paradise Club Hotel
+2025-12-09 16:02:06,397 - WARNING - No hyperlink found for hotel: MarSenses Puerto Pollensa Hotel and Spa
+2025-12-09 16:02:06,397 - WARNING - No hyperlink found for hotel: MarSenses Rosa del Mar Hotel and Spa
+2025-12-09 16:02:06,397 - WARNING - No hyperlink found for hotel: Menorca Experimental
+2025-12-09 16:02:06,397 - WARNING - No hyperlink found for hotel: Mereva Tulum
+2025-12-09 16:02:06,397 - WARNING - No hyperlink found for hotel: Mob
+2025-12-09 16:02:06,397 - WARNING - No hyperlink found for hotel: Mob Hotel Lyon
+2025-12-09 16:02:06,397 - WARNING - No hyperlink found for hotel: Mob Hotel Paris les Puces
+2025-12-09 16:02:06,398 - WARNING - No hyperlink found for hotel: Mob House
+2025-12-09 16:02:06,398 - WARNING - No hyperlink found for hotel: Montbriand Antony
+2025-12-09 16:02:06,398 - WARNING - No hyperlink found for hotel: Montbriand Berny Group
+2025-12-09 16:02:06,398 - WARNING - No hyperlink found for hotel: Montesol Experimental Ibiza
+2025-12-09 16:02:06,398 - WARNING - No hyperlink found for hotel: Montfleuri Paris
+2025-12-09 16:02:06,398 - WARNING - No hyperlink found for hotel: Morgan Dublin
+2025-12-09 16:02:06,398 - WARNING - No hyperlink found for hotel: Muralto Madrid Princesa
+2025-12-09 16:02:06,398 - WARNING - No hyperlink found for hotel: Neptuno Palma
+2025-12-09 16:02:06,398 - WARNING - No hyperlink found for hotel: Nerea Tulum
+2025-12-09 16:02:06,398 - WARNING - No hyperlink found for hotel: Neya
+2025-12-09 16:02:06,398 - WARNING - No hyperlink found for hotel: Neya lisboa
+2025-12-09 16:02:06,398 - WARNING - No hyperlink found for hotel: Neya Porto
+2025-12-09 16:02:06,398 - WARNING - No hyperlink found for hotel: Niksoma Boutique Beach Resort Bali
+2025-12-09 16:02:06,398 - WARNING - No hyperlink found for hotel: Observatoire Luxembourg Paris
+2025-12-09 16:02:06,399 - WARNING - No hyperlink found for hotel: Oh Nice Caledonia Estepona
+2025-12-09 16:02:06,399 - WARNING - No hyperlink found for hotel: Only You Atocha Madrid
+2025-12-09 16:02:06,399 - WARNING - No hyperlink found for hotel: Only You Boutique  Madrid
+2025-12-09 16:02:06,399 - WARNING - No hyperlink found for hotel: Only You Malaga
+2025-12-09 16:02:06,399 - WARNING - No hyperlink found for hotel: Only YOU Sevilla
+2025-12-09 16:02:06,399 - WARNING - No hyperlink found for hotel: Only You Valencia
+2025-12-09 16:02:06,399 - WARNING - No hyperlink found for hotel: Park Lake Luxury Villarrica
+2025-12-09 16:02:06,399 - WARNING - No hyperlink found for hotel: Partouche Hotels
+2025-12-09 16:02:06,399 - WARNING - No hyperlink found for hotel: Pasino Le Havre
+2025-12-09 16:02:06,399 - WARNING - No hyperlink found for hotel: Pasino St Amand les Eaux
+2025-12-09 16:02:06,399 - WARNING - No hyperlink found for hotel: Pavillon Charbonnieres les Bains
+2025-12-09 16:02:06,399 - WARNING - No hyperlink found for hotel: Perla S'illot
+2025-12-09 16:02:06,399 - WARNING - No hyperlink found for hotel: PMG Hotels & Resorts
+2025-12-09 16:02:06,399 - WARNING - No hyperlink found for hotel: Poseidon La Manga Hotel & SPA
+2025-12-09 16:02:06,399 - WARNING - No hyperlink found for hotel: Poseidon Resort
+2025-12-09 16:02:06,399 - WARNING - No hyperlink found for hotel: Prima City Tel Aviv
+2025-12-09 16:02:06,399 - WARNING - No hyperlink found for hotel: Prima Kings Jerusalem
+2025-12-09 16:02:06,399 - WARNING - No hyperlink found for hotel: Prima Music Eilat
+2025-12-09 16:02:06,401 - WARNING - No hyperlink found for hotel: Prima Palace Jerusalem
+2025-12-09 16:02:06,401 - WARNING - No hyperlink found for hotel: Prima Park Jerusalem
+2025-12-09 16:02:06,401 - WARNING - No hyperlink found for hotel: Prima Royale Jerusalem
+2025-12-09 16:02:06,401 - WARNING - No hyperlink found for hotel: Prima Vera Jerusalem
+2025-12-09 16:02:06,401 - WARNING - No hyperlink found for hotel: Protur
+2025-12-09 16:02:06,401 - WARNING - No hyperlink found for hotel: Protur Alicia Hotel
+2025-12-09 16:02:06,401 - WARNING - No hyperlink found for hotel: Protur Atalaya Apartamentos
+2025-12-09 16:02:06,401 - WARNING - No hyperlink found for hotel: Protur Badía Park Aparthotel
+2025-12-09 16:02:06,401 - WARNING - No hyperlink found for hotel: Protur Bahía Azul Apartamentos
+2025-12-09 16:02:06,402 - WARNING - No hyperlink found for hotel: Protur Biomar Sensatori Resort
+2025-12-09 16:02:06,402 - WARNING - No hyperlink found for hotel: Protur Bonaire Aparthotel
+2025-12-09 16:02:06,402 - WARNING - No hyperlink found for hotel: Protur Bonamar
+2025-12-09 16:02:06,402 - WARNING - No hyperlink found for hotel: Protur Floriana Resort Aparthotel
+2025-12-09 16:02:06,402 - WARNING - No hyperlink found for hotel: Protur Monte Safari
+2025-12-09 16:02:06,402 - WARNING - No hyperlink found for hotel: Protur Naisa Palma
+2025-12-09 16:02:06,402 - WARNING - No hyperlink found for hotel: Protur Palmeras Playa Hotel
+2025-12-09 16:02:06,402 - WARNING - No hyperlink found for hotel: Protur Playa Cala Millor
+2025-12-09 16:02:06,402 - WARNING - No hyperlink found for hotel: Protur Roquetas Hotel & Spa Almeria
+2025-12-09 16:02:06,402 - WARNING - No hyperlink found for hotel: Protur Sa Coma Playa Hotel & Spa
+2025-12-09 16:02:06,403 - WARNING - No hyperlink found for hotel: Protur Safari Park Aparthotel
+2025-12-09 16:02:06,403 - WARNING - No hyperlink found for hotel: Protur Turo Pins
+2025-12-09 16:02:06,403 - WARNING - No hyperlink found for hotel: Protur Vista Badía Aparthotel
+2025-12-09 16:02:06,403 - WARNING - No hyperlink found for hotel: Pullman Paris Bercy
+2025-12-09 16:02:06,403 - WARNING - No hyperlink found for hotel: Reef 28 Playa del Carmen
+2025-12-09 16:02:06,403 - WARNING - No hyperlink found for hotel: Reef Coco Beach Playa del Carmen
+2025-12-09 16:02:06,404 - WARNING - No hyperlink found for hotel: Reef Playacar Playa del Carmen
+2025-12-09 16:02:06,404 - WARNING - No hyperlink found for hotel: Reef Resorts
+2025-12-09 16:02:06,404 - WARNING - No hyperlink found for hotel: Regina Biarritz
+2025-12-09 16:02:06,404 - WARNING - No hyperlink found for hotel: Residence Charles Floquet Paris
+2025-12-09 16:02:06,404 - WARNING - No hyperlink found for hotel: Romantica Colonia de St Jordi
+2025-12-09 16:02:06,404 - WARNING - No hyperlink found for hotel: Sacha Paris
+2025-12-09 16:02:06,404 - WARNING - No hyperlink found for hotel: Six Hotel Paris
+2025-12-09 16:02:06,404 - WARNING - No hyperlink found for hotel: Sofitel Dubai the Palm
+2025-12-09 16:02:06,404 - WARNING - No hyperlink found for hotel: Son Sabater by Zafiro
+2025-12-09 16:02:06,404 - WARNING - No hyperlink found for hotel: Sonesta Arequipa
+2025-12-09 16:02:06,404 - WARNING - No hyperlink found for hotel: Sonesta Bogota
+2025-12-09 16:02:06,404 - WARNING - No hyperlink found for hotel: Sonesta Bucaramanga Santander
+2025-12-09 16:02:06,404 - WARNING - No hyperlink found for hotel: Sonesta Cali
+2025-12-09 16:02:06,404 - WARNING - No hyperlink found for hotel: Sonesta Cartagena
+2025-12-09 16:02:06,404 - WARNING - No hyperlink found for hotel: Sonesta Cusco
+2025-12-09 16:02:06,404 - WARNING - No hyperlink found for hotel: Sonesta el Olivar Lima
+2025-12-09 16:02:06,404 - WARNING - No hyperlink found for hotel: Sonesta Ibague
+2025-12-09 16:02:06,404 - WARNING - No hyperlink found for hotel: Sonesta Loja
+2025-12-09 16:02:06,405 - WARNING - No hyperlink found for hotel: Sonesta Osorno
+2025-12-09 16:02:06,405 - WARNING - No hyperlink found for hotel: Sonesta Pereira
+2025-12-09 16:02:06,405 - WARNING - No hyperlink found for hotel: Sonesta Posadas del Inca Puno
+2025-12-09 16:02:06,405 - WARNING - No hyperlink found for hotel: Sonesta Posadas del Inca Yucay
+2025-12-09 16:02:06,405 - WARNING - No hyperlink found for hotel: Sonesta Valledupar
+2025-12-09 16:02:06,405 - WARNING - No hyperlink found for hotel: St Andre des Arts Paris
+2025-12-09 16:02:06,405 - WARNING - No hyperlink found for hotel: St Petersbourg Paris
+2025-12-09 16:02:06,405 - WARNING - No hyperlink found for hotel: Tartane St Tropez
+2025-12-09 16:02:06,405 - WARNING - No hyperlink found for hotel: Tent Arenal
+2025-12-09 16:02:06,405 - WARNING - No hyperlink found for hotel: tent Bahia de Palma
+2025-12-09 16:02:06,405 - WARNING - No hyperlink found for hotel: tent calvia Beach Mallorca
+2025-12-09 16:02:06,405 - WARNING - No hyperlink found for hotel: tent capi playa Mallorca
+2025-12-09 16:02:06,405 - WARNING - No hyperlink found for hotel: Tent Hotels
+2025-12-09 16:02:06,406 - WARNING - No hyperlink found for hotel: Tent Lloret de mar  Girona
+2025-12-09 16:02:06,406 - WARNING - No hyperlink found for hotel: Tent Mojito Suites Mallorca
+2025-12-09 16:02:06,406 - WARNING - No hyperlink found for hotel: Tent Palmanova Mallorca
+2025-12-09 16:02:06,406 - WARNING - No hyperlink found for hotel: Tent playa de Palma Mallorca
+2025-12-09 16:02:06,406 - WARNING - No hyperlink found for hotel: Tent Torremolinos Malaga
+2025-12-09 16:02:06,406 - WARNING - No hyperlink found for hotel: THB Bamboo Alcudia
+2025-12-09 16:02:06,406 - WARNING - No hyperlink found for hotel: THB Cala Lliteras Mallorca
+2025-12-09 16:02:06,406 - WARNING - No hyperlink found for hotel: THB Dos Playas Mallorca
+2025-12-09 16:02:06,406 - WARNING - No hyperlink found for hotel: THB El Cid Mallorca
+2025-12-09 16:02:06,406 - WARNING - No hyperlink found for hotel: THB Felip Mallorca
+2025-12-09 16:02:06,406 - WARNING - No hyperlink found for hotel: THB Flora Lanzarote
+2025-12-09 16:02:06,406 - WARNING - No hyperlink found for hotel: THB Gran Bahia Mallorca
+2025-12-09 16:02:06,406 - WARNING - No hyperlink found for hotel: THB Gran Playa Mallorca
+2025-12-09 16:02:06,406 - WARNING - No hyperlink found for hotel: THB Guya Playa Mallorca
+2025-12-09 16:02:06,408 - WARNING - No hyperlink found for hotel: THB Hotels
+2025-12-09 16:02:06,408 - WARNING - No hyperlink found for hotel: THB Lanzarote Beach
+2025-12-09 16:02:06,408 - WARNING - No hyperlink found for hotel: THB Los Molinos Ibiza
+2025-12-09 16:02:06,408 - WARNING - No hyperlink found for hotel: THB Maria Isabel Mallorca
+2025-12-09 16:02:06,408 - WARNING - No hyperlink found for hotel: THB Naeco Ibiza
+2025-12-09 16:02:06,408 - WARNING - No hyperlink found for hotel: THB Niagara Mallorca
+2025-12-09 16:02:06,408 - WARNING - No hyperlink found for hotel: THB Ocean Beach Ibiza
+2025-12-09 16:02:06,408 - WARNING - No hyperlink found for hotel: THB Royal Lanzarote
+2025-12-09 16:02:06,409 - WARNING - No hyperlink found for hotel: THB Sa Coma Platja Mallorca
+2025-12-09 16:02:06,409 - WARNING - No hyperlink found for hotel: THB San Fermin Malaga
+2025-12-09 16:02:06,409 - WARNING - No hyperlink found for hotel: THB Sur Mallorca
+2025-12-09 16:02:06,409 - WARNING - No hyperlink found for hotel: THB Tropical Island Lanzarote
+2025-12-09 16:02:06,409 - WARNING - No hyperlink found for hotel: Tomato Urban Retreat Torino
+2025-12-09 16:02:06,409 - WARNING - No hyperlink found for hotel: Tortuga Bay Punta Cana
+2025-12-09 16:02:06,409 - WARNING - No hyperlink found for hotel: Travelodge
+2025-12-09 16:02:06,409 - WARNING - No hyperlink found for hotel: Travelodge Barcelona Fira
+2025-12-09 16:02:06,409 - WARNING - No hyperlink found for hotel: Travelodge Barcelona Poblenou
+2025-12-09 16:02:06,409 - WARNING - No hyperlink found for hotel: Travelodge Madrid Coslada Aeropuerto
+2025-12-09 16:02:06,409 - WARNING - No hyperlink found for hotel: Travelodge Madrid Metropolitano
+2025-12-09 16:02:06,410 - WARNING - No hyperlink found for hotel: Travelodge Madrid Torrelaguna
+2025-12-09 16:02:06,410 - WARNING - No hyperlink found for hotel: Travelodge Valencia Aeropuerto
+2025-12-09 16:02:06,410 - WARNING - No hyperlink found for hotel: Tribe Lyon Croix Rousse
+2025-12-09 16:02:06,410 - WARNING - No hyperlink found for hotel: Tropical St Barthelemy
+2025-12-09 16:02:06,410 - WARNING - No hyperlink found for hotel: Universal Beach
+2025-12-09 16:02:06,410 - WARNING - No hyperlink found for hotel: Verte Vallée Munster
+2025-12-09 16:02:06,410 - WARNING - No hyperlink found for hotel: Villathena
+2025-12-09 16:02:06,410 - WARNING - No hyperlink found for hotel: Vistabella Rosas
+2025-12-09 16:02:06,410 - WARNING - No hyperlink found for hotel: VP Plaza España Design Madrid
+2025-12-09 16:02:06,411 - WARNING - No hyperlink found for hotel: Warwick Allerton Chicago
+2025-12-09 16:02:06,411 - WARNING - No hyperlink found for hotel: Warwick Denver
+2025-12-09 16:02:06,411 - WARNING - No hyperlink found for hotel: Warwick Geneva
+2025-12-09 16:02:06,411 - WARNING - No hyperlink found for hotel: Warwick Grand-Place Brussels
+2025-12-09 16:02:06,411 - WARNING - No hyperlink found for hotel: Warwick Hotels
+2025-12-09 16:02:06,411 - WARNING - No hyperlink found for hotel: Warwick Le Crystal Montreal
+2025-12-09 16:02:06,411 - WARNING - No hyperlink found for hotel: Warwick Melrose Dallas
+2025-12-09 16:02:06,411 - WARNING - No hyperlink found for hotel: Warwick New York
+2025-12-09 16:02:06,411 - WARNING - No hyperlink found for hotel: Warwick Paradise Island Bahamas
+2025-12-09 16:02:06,411 - WARNING - No hyperlink found for hotel: Warwick Paris
+2025-12-09 16:02:06,411 - WARNING - No hyperlink found for hotel: Warwick Reine Astrid Lyon
+2025-12-09 16:02:06,411 - WARNING - No hyperlink found for hotel: Warwick San Francisco
+2025-12-09 16:02:06,411 - WARNING - No hyperlink found for hotel: Warwick Seattle
+2025-12-09 16:02:06,411 - WARNING - No hyperlink found for hotel: Westminster Nice
+2025-12-09 16:02:06,411 - WARNING - No hyperlink found for hotel: Westminster Paris
+2025-12-09 16:02:06,412 - WARNING - No hyperlink found for hotel: Zafiro Alzinar Mar Can Picafort
+2025-12-09 16:02:06,412 - WARNING - No hyperlink found for hotel: Zafiro Bahia
+2025-12-09 16:02:06,412 - WARNING - No hyperlink found for hotel: Zafiro Cala Mesquida
+2025-12-09 16:02:06,412 - WARNING - No hyperlink found for hotel: Zafiro Can Picafort
+2025-12-09 16:02:06,412 - WARNING - No hyperlink found for hotel: Zafiro Hotels
+2025-12-09 16:02:06,412 - WARNING - No hyperlink found for hotel: Zafiro Mallorca
+2025-12-09 16:02:06,412 - WARNING - No hyperlink found for hotel: Zafiro Menorca
+2025-12-09 16:02:06,412 - WARNING - No hyperlink found for hotel: Zafiro Palace Alcudia
+2025-12-09 16:02:06,412 - WARNING - No hyperlink found for hotel: Zafiro Palace Andratx
+2025-12-09 16:02:06,412 - WARNING - No hyperlink found for hotel: Zafiro Palace Palmanova
+2025-12-09 16:02:06,412 - WARNING - No hyperlink found for hotel: Zafiro Palmanova
+2025-12-09 16:02:06,412 - WARNING - No hyperlink found for hotel: Zafiro Rey Don Jaime
+2025-12-09 16:02:06,412 - WARNING - No hyperlink found for hotel: Zafiro Tropic
+2025-12-09 16:02:06,412 - WARNING - No hyperlink found for hotel: Manoir Victoria Quebec
+2025-12-09 16:02:06,413 - WARNING - No hyperlink found for hotel: Manoir Saint Sauveur
+2025-12-09 16:02:06,413 - WARNING - No hyperlink found for hotel: Manoir Sweetsburg Cowansville
+2025-12-09 16:02:06,413 - INFO - Extracted 0 Q-SEO hotels with valid URLs
+2025-12-09 16:02:06,413 - WARNING - No Q-SEO hotels found with valid hyperlinks.
+2025-12-25 16:21:22,339 - INFO - Analyzing URL: https://en.bastionluxuryhotel.com/
+2025-12-25 16:21:22,339 - ERROR - Unexpected error analyzing https://en.bastionluxuryhotel.com/: name 'datetime' is not defined
+Traceback (most recent call last):
+  File "C:\Users\AkramHKIRI\CascadeProjects\qseo-analyzer\qseo_analyzer_enhanced.py", line 73, in analyze_url
+    'timestamp': datetime.now().isoformat(),
+                 ^^^^^^^^
+NameError: name 'datetime' is not defined
+2025-12-25 16:21:23,351 - INFO - Analyzing URL: https://www.hyatt.com/
+2025-12-25 16:21:23,351 - ERROR - Unexpected error analyzing https://www.hyatt.com/: name 'datetime' is not defined
+Traceback (most recent call last):
+  File "C:\Users\AkramHKIRI\CascadeProjects\qseo-analyzer\qseo_analyzer_enhanced.py", line 73, in analyze_url
+    'timestamp': datetime.now().isoformat(),
+                 ^^^^^^^^
+NameError: name 'datetime' is not defined
+2025-12-25 16:21:24,296 - INFO - Analyzing URL: https://www.marriott.com/
+2025-12-25 16:21:24,296 - ERROR - Unexpected error analyzing https://www.marriott.com/: name 'datetime' is not defined
+Traceback (most recent call last):
+  File "C:\Users\AkramHKIRI\CascadeProjects\qseo-analyzer\qseo_analyzer_enhanced.py", line 73, in analyze_url
+    'timestamp': datetime.now().isoformat(),
+                 ^^^^^^^^
+NameError: name 'datetime' is not defined
+2025-12-25 16:21:25,233 - INFO - Analyzing URL: https://www.hilton.com/
+2025-12-25 16:21:25,233 - ERROR - Unexpected error analyzing https://www.hilton.com/: name 'datetime' is not defined
+Traceback (most recent call last):
+  File "C:\Users\AkramHKIRI\CascadeProjects\qseo-analyzer\qseo_analyzer_enhanced.py", line 73, in analyze_url
+    'timestamp': datetime.now().isoformat(),
+                 ^^^^^^^^
+NameError: name 'datetime' is not defined
+2025-12-25 16:21:26,173 - INFO - Analyzing URL: https://www.accor.com/
+2025-12-25 16:21:26,174 - ERROR - Unexpected error analyzing https://www.accor.com/: name 'datetime' is not defined
+Traceback (most recent call last):
+  File "C:\Users\AkramHKIRI\CascadeProjects\qseo-analyzer\qseo_analyzer_enhanced.py", line 73, in analyze_url
+    'timestamp': datetime.now().isoformat(),
+                 ^^^^^^^^
+NameError: name 'datetime' is not defined
+2025-12-25 16:21:27,086 - INFO - Analyzing URL: https://www.ihg.com/
+2025-12-25 16:21:27,086 - ERROR - Unexpected error analyzing https://www.ihg.com/: name 'datetime' is not defined
+Traceback (most recent call last):
+  File "C:\Users\AkramHKIRI\CascadeProjects\qseo-analyzer\qseo_analyzer_enhanced.py", line 73, in analyze_url
+    'timestamp': datetime.now().isoformat(),
+                 ^^^^^^^^
+NameError: name 'datetime' is not defined
+2025-12-25 16:21:28,007 - INFO - Analyzing URL: https://www.ritzcarlton.com/
+2025-12-25 16:21:28,008 - ERROR - Unexpected error analyzing https://www.ritzcarlton.com/: name 'datetime' is not defined
+Traceback (most recent call last):
+  File "C:\Users\AkramHKIRI\CascadeProjects\qseo-analyzer\qseo_analyzer_enhanced.py", line 73, in analyze_url
+    'timestamp': datetime.now().isoformat(),
+                 ^^^^^^^^
+NameError: name 'datetime' is not defined
+2025-12-25 16:21:28,927 - INFO - Analyzing URL: https://www.fourseasons.com/
+2025-12-25 16:21:28,927 - ERROR - Unexpected error analyzing https://www.fourseasons.com/: name 'datetime' is not defined
+Traceback (most recent call last):
+  File "C:\Users\AkramHKIRI\CascadeProjects\qseo-analyzer\qseo_analyzer_enhanced.py", line 73, in analyze_url
+    'timestamp': datetime.now().isoformat(),
+                 ^^^^^^^^
+NameError: name 'datetime' is not defined
+2025-12-25 16:21:29,819 - INFO - Analyzing URL: https://www.radissonhotels.com/
+2025-12-25 16:21:29,820 - ERROR - Unexpected error analyzing https://www.radissonhotels.com/: name 'datetime' is not defined
+Traceback (most recent call last):
+  File "C:\Users\AkramHKIRI\CascadeProjects\qseo-analyzer\qseo_analyzer_enhanced.py", line 73, in analyze_url
+    'timestamp': datetime.now().isoformat(),
+                 ^^^^^^^^
+NameError: name 'datetime' is not defined
+2025-12-25 16:21:30,735 - INFO - Analyzing URL: https://www.bestwestern.com/
+2025-12-25 16:21:30,735 - ERROR - Unexpected error analyzing https://www.bestwestern.com/: name 'datetime' is not defined
+Traceback (most recent call last):
+  File "C:\Users\AkramHKIRI\CascadeProjects\qseo-analyzer\qseo_analyzer_enhanced.py", line 73, in analyze_url
+    'timestamp': datetime.now().isoformat(),
+                 ^^^^^^^^
+NameError: name 'datetime' is not defined
+2025-12-25 16:21:40,332 - INFO - Analyzing URL: https://en.bastionluxuryhotel.com/
+2025-12-25 16:22:17,045 - INFO - Analyzing URL: https://www.hyatt.com/
+2025-12-25 16:22:28,212 - INFO - Analyzing URL: https://www.marriott.com/
+2025-12-25 16:23:30,053 - INFO - Analyzing URL: https://www.hilton.com/
+2025-12-25 16:24:00,070 - ERROR - Timeout loading https://www.hilton.com/
+2025-12-25 16:24:00,998 - INFO - Analyzing URL: https://www.accor.com/
+2025-12-25 16:25:22,467 - INFO - Analyzing URL: https://www.ihg.com/
+2025-12-25 16:25:29,167 - INFO - Analyzing URL: https://www.ritzcarlton.com/
+2025-12-25 16:26:20,418 - INFO - Analyzing URL: https://www.fourseasons.com/
+2025-12-25 16:26:25,468 - INFO - Analyzing URL: https://www.radissonhotels.com/
+2025-12-25 16:26:25,698 - ERROR - Error loading https://www.radissonhotels.com/: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.radissonhotels.com/
+2025-12-25 16:26:26,735 - INFO - Analyzing URL: https://www.bestwestern.com/
+2025-12-25 16:26:51,164 - INFO - Analyzing URL: https://www.369degres.com/
+2025-12-25 16:27:20,408 - INFO - Analyzing URL: https://www.hotelacapulcolloret.com/
+2025-12-25 16:27:41,886 - INFO - Analyzing URL: https://www.aleatulum.com/
+2025-12-25 16:27:42,836 - ERROR - Error loading https://www.aleatulum.com/: net::ERR_CERT_COMMON_NAME_INVALID at https://www.aleatulum.com/
+2025-12-25 16:27:44,503 - INFO - Analyzing URL: https://alfredsommier.com/
+2025-12-25 16:27:58,090 - INFO - Analyzing URL: https://www.alpenvalley.com/
+2025-12-25 16:28:32,811 - INFO - Analyzing URL: https://www.aquabella.fr/fr/
+2025-12-25 16:28:46,499 - INFO - Analyzing URL: https://www.universalbeachhotels.com/en/hoteles/universal-aquamarin-beach-houses
+2025-12-25 16:29:06,457 - INFO - Analyzing URL: https://www.universalbeachhotels.com/en/hoteles/universal-hotel-aquamarin
+2025-12-25 16:29:31,577 - INFO - Analyzing URL: https://hotelarclarambla.com/
+2025-12-25 16:30:04,396 - INFO - Analyzing URL: http://www.hotel-arcade.com/fr/

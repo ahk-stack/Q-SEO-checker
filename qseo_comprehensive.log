@@ -1,0 +1,67 @@
+2025-12-26 14:22:18,871 - INFO - Starting comprehensive analysis of: https://www.369degres.com/
+2025-12-26 14:22:44,661 - INFO - Starting comprehensive analysis of: https://www.hotelacapulcolloret.com/
+2025-12-26 14:23:00,690 - INFO - Starting comprehensive analysis of: https://www.aleatulum.com/
+2025-12-26 14:23:01,264 - ERROR - Error loading main page https://www.aleatulum.com/: net::ERR_CERT_COMMON_NAME_INVALID at https://www.aleatulum.com/
+2025-12-26 14:23:02,637 - INFO - Starting comprehensive analysis of: https://alfredsommier.com/
+2025-12-26 14:23:22,520 - INFO - Starting comprehensive analysis of: https://www.alpenvalley.com/
+2025-12-26 14:23:32,221 - INFO - Starting comprehensive analysis of: https://www.aquabella.fr/fr/
+2025-12-26 14:23:42,628 - INFO - Starting comprehensive analysis of: https://www.universalbeachhotels.com/en/hoteles/universal-aquamarin-beach-houses
+2025-12-26 14:23:50,292 - INFO - Starting comprehensive analysis of: https://www.universalbeachhotels.com/en/hoteles/universal-hotel-aquamarin
+2025-12-26 14:23:58,288 - INFO - Starting comprehensive analysis of: https://hotelarclarambla.com/
+2025-12-26 14:24:03,918 - INFO - Starting comprehensive analysis of: http://www.hotel-arcade.com/fr/
+2025-12-26 14:37:10,259 - INFO - Starting comprehensive analysis of: https://www.369degres.com/
+2025-12-26 14:37:30,920 - INFO - Starting comprehensive analysis of: https://www.hotelacapulcolloret.com/
+2025-12-26 14:37:47,564 - INFO - Starting comprehensive analysis of: https://www.aleatulum.com/
+2025-12-26 14:37:47,987 - ERROR - Error loading main page https://www.aleatulum.com/: net::ERR_CERT_COMMON_NAME_INVALID at https://www.aleatulum.com/
+2025-12-26 14:37:49,048 - INFO - Starting comprehensive analysis of: https://alfredsommier.com/
+2025-12-26 14:38:13,856 - INFO - Starting comprehensive analysis of: https://www.alpenvalley.com/
+2025-12-26 14:38:27,831 - INFO - Starting comprehensive analysis of: https://www.aquabella.fr/fr/
+2025-12-26 14:38:42,674 - INFO - Starting comprehensive analysis of: https://www.universalbeachhotels.com/en/hoteles/universal-aquamarin-beach-houses
+2025-12-26 14:38:52,642 - INFO - Starting comprehensive analysis of: https://www.universalbeachhotels.com/en/hoteles/universal-hotel-aquamarin
+2025-12-26 14:39:07,753 - INFO - Starting comprehensive analysis of: https://hotelarclarambla.com/
+2025-12-26 14:39:13,624 - INFO - Starting comprehensive analysis of: http://www.hotel-arcade.com/fr/
+2025-12-26 14:39:43,629 - ERROR - Error loading main page http://www.hotel-arcade.com/fr/: Timeout 30000ms exceeded.
+2025-12-26 14:40:03,498 - INFO - Starting comprehensive analysis of: https://www.369degres.com/
+2025-12-26 14:40:20,520 - INFO - Starting comprehensive analysis of: https://www.hotelacapulcolloret.com/
+2025-12-26 14:40:37,075 - INFO - Starting comprehensive analysis of: https://www.aleatulum.com/
+2025-12-26 14:40:37,433 - ERROR - Error loading main page https://www.aleatulum.com/: net::ERR_CERT_COMMON_NAME_INVALID at https://www.aleatulum.com/
+2025-12-26 14:40:38,623 - INFO - Starting comprehensive analysis of: https://alfredsommier.com/
+2025-12-26 14:40:58,531 - INFO - Starting comprehensive analysis of: https://www.alpenvalley.com/
+2025-12-26 14:41:07,589 - INFO - Starting comprehensive analysis of: https://www.aquabella.fr/fr/
+2025-12-26 14:41:16,516 - INFO - Starting comprehensive analysis of: https://www.universalbeachhotels.com/en/hoteles/universal-aquamarin-beach-houses
+2025-12-26 14:41:23,446 - INFO - Starting comprehensive analysis of: https://www.universalbeachhotels.com/en/hoteles/universal-hotel-aquamarin
+2025-12-26 14:41:33,322 - INFO - Starting comprehensive analysis of: https://hotelarclarambla.com/
+2025-12-26 14:41:39,235 - INFO - Starting comprehensive analysis of: http://www.hotel-arcade.com/fr/
+2025-12-26 14:49:21,935 - INFO - Starting comprehensive analysis of: https://www.369degres.com/
+2025-12-26 14:49:43,601 - INFO - Starting comprehensive analysis of: https://www.hotelacapulcolloret.com/
+2025-12-26 14:49:58,391 - INFO - Starting comprehensive analysis of: https://www.aleatulum.com/
+2025-12-26 14:49:58,779 - ERROR - Error loading main page https://www.aleatulum.com/: net::ERR_CERT_COMMON_NAME_INVALID at https://www.aleatulum.com/
+2025-12-26 14:50:00,132 - INFO - Starting comprehensive analysis of: https://alfredsommier.com/
+2025-12-26 14:50:22,307 - INFO - Starting comprehensive analysis of: https://www.alpenvalley.com/
+2025-12-26 14:50:31,811 - INFO - Starting comprehensive analysis of: https://www.aquabella.fr/fr/
+2025-12-26 14:50:45,147 - INFO - Starting comprehensive analysis of: https://www.universalbeachhotels.com/en/hoteles/universal-aquamarin-beach-houses
+2025-12-26 14:50:59,523 - INFO - Starting comprehensive analysis of: https://www.universalbeachhotels.com/en/hoteles/universal-hotel-aquamarin
+2025-12-26 14:51:10,084 - INFO - Starting comprehensive analysis of: https://hotelarclarambla.com/
+2025-12-26 14:51:17,155 - INFO - Starting comprehensive analysis of: http://www.hotel-arcade.com/fr/
+2025-12-26 14:54:02,499 - INFO - Starting comprehensive analysis of: https://www.369degres.com/
+2025-12-26 14:54:25,961 - INFO - Starting comprehensive analysis of: https://www.hotelacapulcolloret.com/
+2025-12-26 14:54:50,423 - INFO - Starting comprehensive analysis of: https://www.aleatulum.com/
+2025-12-26 14:54:50,817 - ERROR - Error loading main page https://www.aleatulum.com/: net::ERR_CERT_COMMON_NAME_INVALID at https://www.aleatulum.com/
+2025-12-26 14:54:52,415 - INFO - Starting comprehensive analysis of: https://alfredsommier.com/
+2025-12-26 14:55:15,140 - INFO - Starting comprehensive analysis of: https://www.alpenvalley.com/
+2025-12-26 14:55:33,115 - INFO - Starting comprehensive analysis of: https://www.aquabella.fr/fr/
+2025-12-26 14:55:47,896 - INFO - Starting comprehensive analysis of: https://www.universalbeachhotels.com/en/hoteles/universal-aquamarin-beach-houses
+2025-12-26 14:56:04,085 - INFO - Starting comprehensive analysis of: https://www.universalbeachhotels.com/en/hoteles/universal-hotel-aquamarin
+2025-12-26 14:56:29,084 - INFO - Starting comprehensive analysis of: https://hotelarclarambla.com/
+2025-12-26 14:56:43,975 - INFO - Starting comprehensive analysis of: http://www.hotel-arcade.com/fr/
+2025-12-26 16:21:17,980 - INFO - Starting comprehensive analysis of: https://www.369degres.com/
+2025-12-26 16:21:38,527 - INFO - Starting comprehensive analysis of: https://www.hotelacapulcolloret.com/
+2025-12-26 16:22:05,024 - INFO - Starting comprehensive analysis of: https://www.aleatulum.com/
+2025-12-26 16:22:05,401 - ERROR - Error loading main page https://www.aleatulum.com/: net::ERR_CERT_COMMON_NAME_INVALID at https://www.aleatulum.com/
+2025-12-26 16:22:07,221 - INFO - Starting comprehensive analysis of: https://alfredsommier.com/
+2025-12-26 16:22:31,555 - INFO - Starting comprehensive analysis of: https://www.alpenvalley.com/
+2025-12-26 16:22:42,028 - INFO - Starting comprehensive analysis of: https://www.aquabella.fr/fr/
+2025-12-26 16:23:06,115 - INFO - Starting comprehensive analysis of: https://www.universalbeachhotels.com/en/hoteles/universal-aquamarin-beach-houses
+2025-12-26 16:23:17,027 - INFO - Starting comprehensive analysis of: https://www.universalbeachhotels.com/en/hoteles/universal-hotel-aquamarin
+2025-12-26 16:23:30,149 - INFO - Starting comprehensive analysis of: https://hotelarclarambla.com/
+2025-12-26 16:23:38,186 - INFO - Starting comprehensive analysis of: http://www.hotel-arcade.com/fr/
